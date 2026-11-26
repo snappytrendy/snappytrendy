@@ -2,20 +2,20 @@
 
 # Hi 👋, I'm Diana Rose Munuhe
 
-**Frontend Developer | CS Diploma (Credit) | Cybersecurity & Networking Learner**
+**Frontend Developer | CS Diploma (Credit)**
 
 *"Clean Interfaces, Practical Systems"*
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-FF69B4?style=for-the-badge&logo=vercel&logoColor=white)](#)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-D87093?style=for-the-badge&logo=githubpages&logoColor=white)](https://snappytrendy.github.io/Personal-Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=FF85A2)](https://github.com/snappytrendy)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=D87093)](https://github.com/snappytrendy)
 
 </div>
 
 ---
 
 ### 🌸 About Me
-Frontend developer based in **Nairobi** with a **Diploma in Computer Science (Credit)**, building responsive web interfaces while growing core skills in **Cybersecurity** and **Networking**.
+Frontend developer based in **Nairobi** with a **Diploma in Computer Science (Credit)**. I build responsive interfaces and am currently learning cybersecurity.
 
 ---
 
@@ -28,15 +28,15 @@ Frontend developer based in **Nairobi** with a **Diploma in Computer Science (Cr
 
 ### 🚀 Projects & Work
 
-| Project | Status | Description | Stack |
+| Project | Status | Overview | Stack |
 | :--- | :--- | :--- | :--- |
-| **Veloris** | ![Active](https://img.shields.io/badge/Status-Active-FF69B4?style=flat-square) | E-commerce admin dashboard UI & product views | `React` `Vite` `Tailwind` `pnpm` |
-| **AI Doc Assistant** | ![In Dev](https://img.shields.io/badge/Status-In_Dev-F59E0B?style=flat-square) | Web interface for document improvement workflows | `React` `JavaScript` `CSS` |
-| **DRWM Web Studio** | ![Paused](https://img.shields.io/badge/Status-Paused-6B7280?style=flat-square) | Small-business website & operations concepts | `HTML` `CSS` `JavaScript` |
+| **Veloris** | ![Active](https://img.shields.io/badge/Status-Active-D87093?style=flat-square) | Frontend dashboard interface and product views | `React` `Vite` `Tailwind` `pnpm` |
+| **AI Doc Assistant** | ![In Dev](https://img.shields.io/badge/Status-In_Dev-F59E0B?style=flat-square) | Web interface for document workflows | `React` `JavaScript` `CSS` |
+| **DRWM Web Studio** | ![Paused](https://img.shields.io/badge/Status-Paused-6B7280?style=flat-square) | Web design and studio concepts | `HTML` `CSS` `JavaScript` |
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Tech Stack & Areas of Study
 
 <div align="center">
 
@@ -48,22 +48,20 @@ Frontend developer based in **Nairobi** with a **Diploma in Computer Science (Cr
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-**Tools & Foundations**  
+**Workflow & Study**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=FF69B4)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=D87093)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco_Networking-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Cisco](https://img.shields.io/badge/Networking-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
 </div>
 
 ---
 
-### 🤝 Collaborate With Me
-Open to **Frontend**, **IT Support / Service Desk**, and **Junior Tech** opportunities or practical web builds.
-
 ### 📫 Connect With Me
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-snappytrendy-FF69B4?style=for-the-badge&logo=github&logoColor=white)]([https://github.com/snappytrendy](https://snappytrendy.github.io/Personal-Portfolio/))
+[![Portfolio](https://img.shields.io/badge/Portfolio-snappytrendy-D87093?style=for-the-badge&logo=githubpages&logoColor=white)](https://snappytrendy.github.io/Personal-Portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-snappytrendy-181717?style=for-the-badge&logo=github&logoColor=D87093)](https://github.com/snappytrendy)
 
 </div>
